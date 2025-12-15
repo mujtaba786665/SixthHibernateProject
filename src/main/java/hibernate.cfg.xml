@@ -1,0 +1,21 @@
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- DB connection -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/hibernateDB</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">Mujtaba@786</property>
+
+        <!-- Hibernate settings -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+        <property name="hibernate.show_sql">true</property>
+
+        <!-- Format SQL neatly -->
+        <property name="hibernate.format_sql">true</property>
+        <!-- Mapping -->
+        <mapping class="com.mulla.FifthProject.Student"/>
+        <mapping class="com.mulla.FifthProject.Address"/>
+
+    </session-factory>
+</hibernate-configuration>
